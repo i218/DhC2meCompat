@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.i218.dhc2mecompat.mixin",
+  "plugin": "io.github.i218.dhc2mecompat.mixin.CompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DhCacheVisitorMixin"
+  ]
+}
