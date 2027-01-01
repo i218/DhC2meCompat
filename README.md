@@ -89,4 +89,8 @@ interface the mixin names; it is not packaged.
 
 ## License
 
+Copyright (c) 2026, Distant Horizons C2ME Compatibility contributors — [https://github.com/i218/DhC2meCompat](https://github.com/i218/DhC2meCompat)
+
+All rights reserved.
+
 BSD 3-Clause, see [LICENSE](LICENSE).

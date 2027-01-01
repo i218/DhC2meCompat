@@ -1,3 +1,13 @@
+
+
+## License
+
+Copyright (c) 2026, Distant Horizons C2ME Compatibility contributors — [https://github.com/i218/DhC2meCompat](https://github.com/i218/DhC2meCompat)
+
+All rights reserved.
+
+Licensed under the [BSD 3-Clause License](https://github.com/i218/DhC2meCompat/blob/main/LICENSE).
+
 <!-- Draft listing text for Modrinth and CurseForge. Not published yet. -->
 
 # Distant Horizons C2ME Compatibility
